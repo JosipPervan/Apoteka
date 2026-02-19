@@ -1,0 +1,199 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.0">
+  <diagram id="07fea595-8f29-1299-0266-81d95cde20df" name="Page-1">
+    <mxGraphModel dx="1453" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="atplgGEX1ZtIgq6edVkH-113" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="316" y="40" width="334" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-114" value="Farmaceut" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="130" width="60" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-115" value="Apoteka" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="386" y="40" width="194" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-116" value="Validacija recepata" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="374.25" y="240" width="97" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-118" value="Izdavanje lijekova" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="367.75" y="305" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-119" value="Evidencija pacijenata" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="367.75" y="385" width="114.5" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-120" value="Pristup platformi" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="374.25" y="100" width="97" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-121" value="" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-116" target="atplgGEX1ZtIgq6edVkH-118" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="450" y="270" as="sourcePoint" />
+            <mxPoint x="414" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-123" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="430" y="280" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-125" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="430" y="355" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-126" value="Pregled izvještaja" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="423.19" y="490" width="119.62" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-127" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-126" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="570" as="sourcePoint" />
+            <mxPoint x="440" y="497" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-128" value="Pristup platformi" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="95" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-129" value="Ažuriranje zaliha" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="170" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-130" value="Generiranje narudžbi" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="235" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-131" value="Provjera stanja skladišta" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="305" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-134" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-128" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="330" as="sourcePoint" />
+            <mxPoint x="750" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-135" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-129" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="330" as="sourcePoint" />
+            <mxPoint x="740" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-136" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-130" target="atplgGEX1ZtIgq6edVkH-147" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="330" as="sourcePoint" />
+            <mxPoint x="760" y="152.0967741935484" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-137" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-131" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="330" as="sourcePoint" />
+            <mxPoint x="740" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-138" value="Pretraživanje lijekova" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="374.25" y="170" width="97" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-139" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="430" y="140" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-140" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-116" target="atplgGEX1ZtIgq6edVkH-138" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="330" as="sourcePoint" />
+            <mxPoint x="520" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-141" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="430" y="210" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-142" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="atplgGEX1ZtIgq6edVkH-120" target="atplgGEX1ZtIgq6edVkH-138" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="330" as="sourcePoint" />
+            <mxPoint x="520" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-145" value="Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="120" y="570" width="60" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-147" value="Skladištar" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="750" y="130" width="60" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-152" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-120" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="140" as="sourcePoint" />
+            <mxPoint x="210" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-153" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-138" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="160" as="sourcePoint" />
+            <mxPoint x="366" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-154" value="" style="endArrow=none;html=1;rounded=0;entryX=0.018;entryY=0.325;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-116" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="180" as="sourcePoint" />
+            <mxPoint x="390" y="186" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-156" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-118" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="220" as="sourcePoint" />
+            <mxPoint x="394" y="322" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-157" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-119" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="240" as="sourcePoint" />
+            <mxPoint x="385" y="402" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="atplgGEX1ZtIgq6edVkH-163" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.482;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-119" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="422.77" y="355" as="sourcePoint" />
+            <mxPoint x="422.60999999999984" y="379.2700000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-1" value="Provjera stanja skladišta" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="385" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-2" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="v2yJP_8MYCgfXDiGN_iC-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="630" y="340" as="sourcePoint" />
+            <mxPoint x="740" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-5" value="" style="endArrow=none;html=1;rounded=0;entryX=0.284;entryY=0.066;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-126" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="280" as="sourcePoint" />
+            <mxPoint x="340" y="382.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-6" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="atplgGEX1ZtIgq6edVkH-126" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="760" y="280" as="sourcePoint" />
+            <mxPoint x="710" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-7" value="Upravljanje korisnicima" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="570" width="119.62" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-8" value="Konfiguracija sustava" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="630" width="119.62" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-9" value="Generiranje izvještaja" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="690" width="119.62" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-10" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="v2yJP_8MYCgfXDiGN_iC-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="595" as="sourcePoint" />
+            <mxPoint x="263" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-11" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="620" as="sourcePoint" />
+            <mxPoint x="340" y="654.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2yJP_8MYCgfXDiGN_iC-12" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="640" as="sourcePoint" />
+            <mxPoint x="340" y="714.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

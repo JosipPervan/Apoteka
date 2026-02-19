@@ -1,0 +1,1 @@
+Web aplikacija za potporu poslovanju apoteke koja omogućava upravljanje skladištem , narudžbu i izadavnje lijekova, baratanje receptima i e-receptima i slične stvari. Arhitektura aplikacije je debeli poslužitelj s centraliziranom bazom podataka i tanki klijenti koji koriste aplikaciju kroz web preglednik

@@ -1,0 +1,229 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="27.1.6">
+  <diagram name="Page-1" id="zgBfKmmgLwvEa_dlwsiI">
+    <mxGraphModel dx="1827" dy="859" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mAowHqdeb8cXw14TNe-b-9" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="230" y="250" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-6" value="&lt;div&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.5;rotation=90;rounded=1;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-9">
+          <mxGeometry x="25" y="-25" width="90" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-7" value="P1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-9">
+          <mxGeometry x="40" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-8" value="Prijava u sustav" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-9">
+          <mxGeometry x="40" y="56" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-10" value="&#xa;Obrada recepata&#xa;&#xa;" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="230" y="400" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-11" value="&lt;div&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.5;rotation=90;rounded=1;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-10">
+          <mxGeometry x="25" y="-25" width="90" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-12" value="P2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-10">
+          <mxGeometry x="40" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-13" value="Obrada recepata" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-10">
+          <mxGeometry x="40" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-14" value="Izdavanje i plaćanje" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="230" y="563" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-15" value="&lt;div&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.5;rotation=90;rounded=1;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-14">
+          <mxGeometry x="25" y="-25" width="90" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-16" value="P3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-14">
+          <mxGeometry x="40" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-17" value="Izdavanje i plaćanje" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-14">
+          <mxGeometry x="40" y="55" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-18" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="230" y="756" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-19" value="&lt;div&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.5;rotation=90;rounded=1;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-18">
+          <mxGeometry x="25" y="-25" width="90" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-20" value="P4" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-18">
+          <mxGeometry x="40" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-21" value="Upravljanje zalihama / narudžbe" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="mAowHqdeb8cXw14TNe-b-18">
+          <mxGeometry x="40" y="54" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-22" value="Farmaceut" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-172" y="255" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-23" value="Administrator" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="499" y="764" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-24" value="Skladištar" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="434" y="940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-25" value="Pacijent" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="643" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-26" value="Sustav e-recepata" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="423" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-27" value="Dobavljač" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-67" y="760" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-33" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-22" target="mAowHqdeb8cXw14TNe-b-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-31" y="287" as="sourcePoint" />
+            <mxPoint x="19" y="237" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-34" value="Korisnički podaci" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="27" y="243" width="117" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-39" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0.586;exitY=0.999;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-6" target="mAowHqdeb8cXw14TNe-b-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="121" y="307" as="sourcePoint" />
+            <mxPoint x="240" y="283" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-40" value="Pristup sustavu" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="17.5" y="277" width="128.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-41" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-6" target="mAowHqdeb8cXw14TNe-b-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="257" y="402" as="sourcePoint" />
+            <mxPoint x="307" y="352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-42" value="Šifra recepta" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="332" y="347" width="65" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-43" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-22" target="mAowHqdeb8cXw14TNe-b-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="386" as="sourcePoint" />
+            <mxPoint x="70" y="336" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-44" value="Šifra recepta" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=20;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="38" y="332" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-45" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-11" target="mAowHqdeb8cXw14TNe-b-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="427" y="470" as="sourcePoint" />
+            <mxPoint x="477" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-46" value="Zahtjev validacije" style="text;whiteSpace=wrap;rotation=5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="406.9985338092672" y="401.998275862069" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-47" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-26" target="mAowHqdeb8cXw14TNe-b-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="444" y="563" as="sourcePoint" />
+            <mxPoint x="494" y="513" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-50" value="Podaci recepta" style="text;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="403.99669921875005" y="437.99334960937506" width="108" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-51" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-11" target="mAowHqdeb8cXw14TNe-b-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="288" y="520" as="sourcePoint" />
+            <mxPoint x="338" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-52" value="Popis lijekova" style="text;whiteSpace=wrap;fontSize=14;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="502" width="69" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-53" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-22" target="mAowHqdeb8cXw14TNe-b-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-109" y="502" as="sourcePoint" />
+            <mxPoint x="-59" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-54" value="Potvrda izdavanja" style="text;whiteSpace=wrap;fontSize=14;rotation=40;" vertex="1" parent="1">
+          <mxGeometry x="26.999568292025813" y="465.9999131196121" width="123" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-55" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-15" target="mAowHqdeb8cXw14TNe-b-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="450" y="625" as="sourcePoint" />
+            <mxPoint x="500" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-56" value="Podaci plaćanja" style="text;whiteSpace=wrap;rotation=-25;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="422.00241379310347" y="507.00319032866383" width="113" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-57" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-26" target="mAowHqdeb8cXw14TNe-b-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="656" as="sourcePoint" />
+            <mxPoint x="490" y="606" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-58" value="Potvrda plaćanja" style="text;whiteSpace=wrap;rotation=-25;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="430.9955172413793" y="545.9980179148707" width="117" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-59" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-15" target="mAowHqdeb8cXw14TNe-b-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="332" y="740" as="sourcePoint" />
+            <mxPoint x="382" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-60" value="Ažuriraj zalihe" style="text;whiteSpace=wrap;align=center;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="341.28" y="682" width="67.72" height="47.94" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-61" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-19" target="mAowHqdeb8cXw14TNe-b-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="236" y="740" as="sourcePoint" />
+            <mxPoint x="286" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-62" value="Niska zaliha" style="text;whiteSpace=wrap;align=center;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="201" y="682.1600000000001" width="62.06" height="47.78" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-63" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.205;exitY=0.989;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-19" target="mAowHqdeb8cXw14TNe-b-27">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="144" y="874" as="sourcePoint" />
+            <mxPoint x="194" y="824" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-64" value="Narudžbenica" style="text;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="88.00476190476192" y="745.9992257254463" width="102" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-66" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.552;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-27" target="mAowHqdeb8cXw14TNe-b-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="141" y="847" as="sourcePoint" />
+            <mxPoint x="191" y="797" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-67" value="Potvrda isporuke" style="text;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80.00378627232134" y="781.9971428571429" width="118" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-68" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-19" target="mAowHqdeb8cXw14TNe-b-23">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="397" y="814" as="sourcePoint" />
+            <mxPoint x="447" y="764" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-69" value="Izvještaji" style="text;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="397.00491446659487" y="745.9955172413793" width="74" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-70" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-19" target="mAowHqdeb8cXw14TNe-b-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="404" y="880" as="sourcePoint" />
+            <mxPoint x="454" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-71" value="Stanje skladišta" style="text;whiteSpace=wrap;rotation=45;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="386.9971428571429" y="857.0019280133929" width="112" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-73" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="mAowHqdeb8cXw14TNe-b-24" target="mAowHqdeb8cXw14TNe-b-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="308" y="946" as="sourcePoint" />
+            <mxPoint x="358" y="896" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mAowHqdeb8cXw14TNe-b-74" value="Zaprimanje robe" style="text;whiteSpace=wrap;rotation=45;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="325.0042857142858" y="898.0019280133929" width="115" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
